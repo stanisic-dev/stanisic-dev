@@ -65,7 +65,7 @@ A browser-only market microstructure terminal on live public data. It keeps thre
 
 ### [app-forge](https://github.com/stanisic-dev/app-forge)
 
-Describe an app by voice or text and an agent plans it, writes the files, runs checks and shows a sandboxed live preview. You can press Stop at any step and give it a new instruction. The demo replays a real session, or you can run it with your own key. It has 88 unit tests at about 98 % line coverage, plus 9 e2e tests.
+Describe an app by voice or text and an agent plans it, writes the files, runs checks and shows a sandboxed live preview. You can press Stop at any step and give it a new instruction. The demo replays a real session, or you can run it with your own key. It has 88 unit tests at about 98 % line coverage, plus 8 e2e tests.
 
 `TypeScript` `LLM agents` `CodeMirror 6` `Vite` `Playwright`
 
