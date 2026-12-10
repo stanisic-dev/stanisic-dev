@@ -26,6 +26,8 @@
 
 I build products end to end: the idea, the architecture, the code, the servers it runs on and the numbers that say whether it works.
 
+**How I work:** I build with AI coding agents. I set the architecture, write the specs and tests, review every change and run it in production. The repos below are standalone extracts of systems that run inside my products, published in December 2026.
+
 - 🌐 **Four products in production.** [Formion](https://formion.ai) is a trading platform with 169 pages in 11 languages, a self-custody multi-chain wallet and a Chrome extension. [Vendreel](https://vendreel.com) is an AI media studio with 31 creation studios and voiceover in 29 languages. [BetGenius](https://betgenius.live) runs sports analytics on 150+ backend services and odds from about 60 sources, across 9 sports. OMNIX is my private voice-driven app builder and ops brain.
 - 📈 **Trading and market data.** I keep live order books for Binance, Bybit and Hyperliquid correct while their sockets drop, and draw them at 10 columns a second. I've integrated Bybit, Binance, Hyperliquid and cTrader over REST and WebSocket, and every bot runs inside hard risk limits.
 - 🤖 **AI agents.** I build agents that plan, write files, run checks and can be stopped at any moment. Behind them are multi-provider routing with budgets and circuit breakers, tool use with a server-side policy for anything that touches money, and realtime voice.
