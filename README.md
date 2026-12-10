@@ -12,6 +12,7 @@
 
 <p align="center">
   TypeScript · Python · Rust · Solidity · C# · Next.js · Node.js<br>
+  AI &amp; LLM agents · RAG · REST &amp; WebSocket APIs · real-time data · quant research<br>
   📍 Belgrade, Serbia
 </p>
 
@@ -41,7 +42,7 @@ I build products end to end: the idea, the architecture, the code, the servers i
   <img alt="Data and infrastructure" src="https://skillicons.dev/icons?i=postgres,sqlite,redis,docker,linux,nginx,cloudflare,githubactions&perline=8">
 </p>
 
-<p align="center"><sub><b>Also:</b> Foundry · Prisma · WebSockets · LLM agents · MediaPipe · PyO3 · Playwright</sub></p>
+<p align="center"><sub><b>Also:</b> LLM agents &amp; tool use · RAG &amp; embeddings · prompt evals · REST · GraphQL · WebSockets · Foundry · Prisma · MediaPipe · PyO3 · Playwright</sub></p>
 
 ## ⭐ Featured work
 
