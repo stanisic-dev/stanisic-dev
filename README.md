@@ -126,7 +126,7 @@ A reorg-safe EVM indexer with a REST + GraphQL API and a token dashboard on real
 
 ## 📦 Open-source libraries
 
-Small, tested pieces I pulled out of my products. Each one has a live browser demo.
+Small, tested pieces I pulled out of my products. All but one run as a live demo in the browser.
 
 | Project | What it is | Stack | Demo |
 |---|---|---|---|
