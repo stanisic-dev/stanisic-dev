@@ -116,12 +116,20 @@ A reorg-safe EVM indexer with a REST + GraphQL API and a token dashboard on real
 
 </td>
 </tr>
-<!-- FLAGSHIP: creative-forge — add a row here (same layout) once the repo is public:
 <tr>
 <td width="46%"><a href="https://github.com/stanisic-dev/creative-forge"><img alt="creative-forge" src="https://raw.githubusercontent.com/stanisic-dev/creative-forge/main/docs/media/workspace-dark.png"></a></td>
-<td> ### [creative-forge](https://github.com/stanisic-dev/creative-forge) … **[▶ Live demo](…)** </td>
+<td>
+
+### [creative-forge](https://github.com/stanisic-dev/creative-forge)
+
+A brand-kit creative generator from the Vendreel side of my work. Data-driven templates render Instagram carousels, IAB banners, thumbnails and short animated clips from one deterministic renderer that gives the same pixels in the browser and on the server. A CSV turns into dozens of on-brand creatives, and an AI media pipeline handles background removal and upscaling with provider fallback and per-user cost caps.
+
+`TypeScript` `Canvas` `Vite` `Node.js` `ffmpeg` `fal.ai`
+
+**[▶ Live demo](https://stanisic-dev.github.io/creative-forge/)**
+
+</td>
 </tr>
--->
 </table>
 
 ## 📦 Open-source libraries
