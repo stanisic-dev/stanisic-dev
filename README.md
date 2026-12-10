@@ -19,9 +19,7 @@
 <p align="center">
   <a href="https://stanisic.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-stanisic.dev-ff5a1f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:stanisic.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-stanisic.dev%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <!-- LINKEDIN: main session fills in the profile URL, then uncomment:
-  <a href="https://www.linkedin.com/in/LINKEDIN_HANDLE"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Stani%C5%A1i%C4%87-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  -->
+  <a href="https://www.linkedin.com/in/stanisic-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Stani%C5%A1i%C4%87-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://formion.ai"><img alt="formion.ai" src="https://img.shields.io/badge/formion.ai-trading%20platform-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://vendreel.com"><img alt="vendreel.com" src="https://img.shields.io/badge/vendreel.com-AI%20media%20studio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
