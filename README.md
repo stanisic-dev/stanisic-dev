@@ -131,6 +131,20 @@ A brand-kit creative generator from the Vendreel side of my work. Data-driven te
 
 </td>
 </tr>
+<tr>
+<td width="46%"><a href="https://github.com/stanisic-dev/space-planner"><img alt="space-planner" src="https://raw.githubusercontent.com/stanisic-dev/space-planner/main/docs/media/screenshot-3d.png"></a></td>
+<td>
+
+### [space-planner](https://github.com/stanisic-dev/space-planner)
+
+A to-scale 3D room planner from the Vendreel side of my work. You draw a floor plan in real metres with snapping and typed lengths, add doors and windows, drag in parametric furniture that warns about overlaps and blocked door swings, then orbit or walk through it in Three.js under day, evening or night light. Plans travel as a share link packed into the URL, and a turntable video renders in the browser.
+
+`TypeScript` `Three.js` `WebGL` `Vite` `Playwright`
+
+**[▶ Live demo](https://stanisic-dev.github.io/space-planner/)**
+
+</td>
+</tr>
 </table>
 
 ## 📦 Open-source libraries
