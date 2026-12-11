@@ -145,6 +145,20 @@ A to-scale 3D room planner from the Vendreel side of my work. You draw a floor p
 
 </td>
 </tr>
+<tr>
+<td width="46%"><a href="https://github.com/stanisic-dev/ritmo"><img alt="ritmo" src="https://raw.githubusercontent.com/stanisic-dev/ritmo/main/docs/media/screenshot.png"></a></td>
+<td>
+
+### [ritmo](https://github.com/stanisic-dev/ritmo)
+
+A music discovery app from the Vendreel side of my work, co-built with [Stefan Ristić](https://github.com/esardev). It reads only official public APIs (Deezer and iTunes): charts by genre, new releases, search, artist and album pages and 30-second previews, with favourites kept in the browser. It ships as an installable PWA in six languages and five themes, and a CI check fails the build if any downloading or private-API code ever appears.
+
+`JavaScript` `PWA` `Deezer API` `Vitest`
+
+**[▶ Live demo](https://stanisic-dev.github.io/ritmo/)**
+
+</td>
+</tr>
 </table>
 
 ## 📦 Open-source libraries
@@ -163,7 +177,6 @@ Small, tested pieces I pulled out of my products. All but one run as a live demo
 | [llm-router](https://github.com/stanisic-dev/llm-router) | Route LLM calls by cost, quality and health: breakers, budgets, retries | `TypeScript` | [▶ demo](https://stanisic-dev.github.io/llm-router/) |
 | [karaoke-captions](https://github.com/stanisic-dev/karaoke-captions) | Word-by-word captions from ElevenLabs or Whisper timings: SRT, VTT, ASS, canvas | `TypeScript` | [▶ demo](https://stanisic-dev.github.io/karaoke-captions/) |
 | [scroll-scrub-hero](https://github.com/stanisic-dev/scroll-scrub-hero) | Scroll-scrubbed canvas hero with coarse-to-fine preloading, zero dependencies | `JavaScript` | [▶ demo](https://stanisic-dev.github.io/scroll-scrub-hero/) |
-| [ritmo](https://github.com/stanisic-dev/ritmo) | Music discovery from the public Deezer and iTunes APIs: charts, new releases, search, 30-second previews, no downloading | `JavaScript` `PWA` | [▶ demo](https://stanisic-dev.github.io/ritmo/) |
 | [hand-gestures](https://github.com/stanisic-dev/hand-gestures) | Pinch, pinch-zoom, snap and clap from MediaPipe hand landmarks | `TypeScript` `MediaPipe` | [▶ demo](https://stanisic-dev.github.io/hand-gestures/) |
 | [service-sentinel](https://github.com/stanisic-dev/service-sentinel) | A service watchdog: checks, state machine, smart alerts, guarded restarts | `Python` `systemd` | [▶ demo](https://stanisic-dev.github.io/service-sentinel/) |
 
