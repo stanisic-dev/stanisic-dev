@@ -123,7 +123,7 @@ A reorg-safe EVM indexer with a REST + GraphQL API and a token dashboard on real
 
 ### [creative-forge](https://github.com/stanisic-dev/creative-forge)
 
-A brand-kit creative generator from the Vendreel side of my work. Data-driven templates render Instagram carousels, IAB banners, thumbnails and short animated clips from one deterministic renderer that gives the same pixels in the browser and on the server. A CSV turns into dozens of on-brand creatives, and an AI media pipeline handles background removal and upscaling with provider fallback and per-user cost caps.
+A brand-kit creative generator from the Vendreel side of my work, co-built with [Stefan Ristić](https://github.com/esardev). Data-driven templates render Instagram carousels, IAB banners, thumbnails and short animated clips from one deterministic renderer that gives the same pixels in the browser and on the server. A CSV turns into dozens of on-brand creatives, and an AI media pipeline handles background removal and upscaling with provider fallback and per-user cost caps.
 
 `TypeScript` `Canvas` `Vite` `Node.js` `ffmpeg` `fal.ai`
 
