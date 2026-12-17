@@ -159,6 +159,20 @@ A music discovery app from the Vendreel side of my work, co-built with [Stefan R
 
 </td>
 </tr>
+<tr>
+<td width="46%"><a href="https://github.com/stanisic-dev/anatomy-3d"><img alt="anatomy-3d" src="https://raw.githubusercontent.com/stanisic-dev/anatomy-3d/main/docs/media/screenshot.png"></a></td>
+<td>
+
+### [anatomy-3d](https://github.com/stanisic-dev/anatomy-3d)
+
+An interactive 3D atlas of the whole human body from the Vendreel side of my work. 4,711 structures from the Z-Anatomy models, each named in Latin (Terminologia Anatomica), English and Serbian, with CT/MR-style slices that name the vertebra level, joints, muscle compartments with origin and insertion, measuring and a quiz. It is a static site with an offline Blender pipeline that rebuilds the models and the data.
+
+`JavaScript` `Three.js` `WebGL` `Blender` `Vitest`
+
+**[▶ Live demo](https://stanisic-dev.github.io/anatomy-3d/)**
+
+</td>
+</tr>
 </table>
 
 ## 📦 Open-source libraries
