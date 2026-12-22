@@ -20,15 +20,14 @@
   <a href="https://stanisic.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-stanisic.dev-ff5a1f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:stanisic.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-stanisic.dev%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/stanisic-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Stani%C5%A1i%C4%87-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://formion.ai"><img alt="formion.ai" src="https://img.shields.io/badge/formion.ai-trading%20platform-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://vendreel.com"><img alt="vendreel.com" src="https://img.shields.io/badge/vendreel.com-AI%20media%20studio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 I build products end to end: the idea, the architecture, the code, the servers it runs on and the numbers that say whether it works.
 
-**How I work:** I build with AI coding agents. I set the architecture, write the specs and tests, review every change and run it in production. The repos below are standalone extracts of systems that run inside my products, published in December 2026.
+**How I work:** I build with AI coding agents. I set the architecture, write the specs and tests, review every change and run it in production. The repos below are standalone, tested projects published in December 2026; many are extracted from systems that run inside my products.
 
-- 🌐 **Four products in production.** [Formion](https://formion.ai) is a trading platform with 169 pages in 11 languages, a self-custody multi-chain wallet and a Chrome extension. [Vendreel](https://vendreel.com) is an AI media studio with 31 creation studios and voiceover in 29 languages. [BetGenius](https://betgenius.live) runs sports analytics on 150+ backend services and odds from about 60 sources, across 9 sports. OMNIX is my private voice-driven app builder and ops brain.
+- 🌐 **Three products in production.** [Vendreel](https://vendreel.com) is an AI media studio with 31 creation studios and voiceover in 29 languages. [BetGenius](https://betgenius.live) runs sports analytics on 150+ backend services and odds from about 60 sources, across 9 sports. OMNIX is my private voice-driven app builder and ops brain.
 - 📈 **Trading and market data.** I keep live order books for Binance, Bybit and Hyperliquid correct while their sockets drop, and draw them at 10 columns a second. I've integrated Bybit, Binance, Hyperliquid and cTrader over REST and WebSocket, and every bot runs inside hard risk limits.
 - 🤖 **AI agents.** I build agents that plan, write files, run checks and can be stopped at any moment. Behind them are multi-provider routing with budgets and circuit breakers, tool use with a server-side policy for anything that touches money, and realtime voice.
 - 🛠️ **Infrastructure that heals itself.** I run 3 Linux servers behind nginx, systemd and Cloudflare, with automatic failover to a warm standby. An operator detects a fault, fixes it, verifies the fix and writes the postmortem.
@@ -177,7 +176,7 @@ An interactive 3D atlas of the whole human body from the Vendreel side of my wor
 
 ## 📦 Open-source libraries
 
-Small, tested pieces I pulled out of my products. All but one run as a live demo in the browser.
+Small, tested libraries. All but one run as a live demo in the browser.
 
 | Project | What it is | Stack | Demo |
 |---|---|---|---|
@@ -204,12 +203,10 @@ Small, tested pieces I pulled out of my products. All but one run as a live demo
 
 ## 🌐 Products in production (live)
 
-The product code is private. These are the live products the libraries above came from.
+The product code is private. These are the live products.
 
 | Product | What it is |
 |---|---|
-| [**formion.ai**](https://formion.ai) | A trading platform: screeners, order flow, liquidation maps, Strategy Lab, bots on Bybit / Binance / Hyperliquid / cTrader, and the AI assistant FORA |
-| [**Formion Wallet** (Chrome Web Store)](https://chromewebstore.google.com/detail/dkmpdbcfnenlobgkbmnahkhblogebhmj) | A self-custody wallet extension (EIP-1193 / EIP-6963, Manifest V3) |
 | [**vendreel.com**](https://vendreel.com) | An AI media studio: video ads, voiceover in 29 languages, 3D models, websites and interactive lessons |
 | [**betgenius.live**](https://betgenius.live) | Sports analytics: self-learning pick algorithms, with every pick measured against the closing line |
 
