@@ -89,6 +89,20 @@ A runnable SRE lab. A chaos service breaks a small shop (API, worker, Postgres, 
 </td>
 </tr>
 <tr>
+<td width="46%"><a href="https://github.com/stanisic-dev/hookdrill"><img alt="hookdrill" src="https://raw.githubusercontent.com/stanisic-dev/hookdrill/main/docs/img/live.png"></a></td>
+<td>
+
+### [hookdrill](https://github.com/stanisic-dev/hookdrill)
+
+A self-hosted webhook gateway, and a tester for your receiver. It stores every webhook in Postgres before it answers, then forwards it until it gets through. A load test sent 1,091,705 webhooks at about 454 per second on a busy shared machine: none was lost, compared id by id. Eleven failure drills kill workers, stop Redis and slow down the database on purpose. It has 316 tests, a Helm chart and an MCP server. One command starts it; the Helm chart is tested on a local Kubernetes cluster.
+
+**[Live demo](https://hookdrill.vendreel.com)**: break something and watch it recover.
+
+`Python` `FastAPI` `Postgres` `Redis` `Kafka protocol` `Kubernetes` `React`
+
+</td>
+</tr>
+<tr>
 <td width="46%"><a href="https://github.com/stanisic-dev/quant-lab"><img alt="quant-lab" src="https://raw.githubusercontent.com/stanisic-dev/quant-lab/main/docs/media/overfit-dark.png"></a></td>
 <td>
 
